@@ -6,13 +6,14 @@ METHOD:PUBLISH
 X-WR-CALNAME:Earnings Calendar 财报日历
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:av4Dt9EjxApytjXSwCteD
+UID:34w8boP9cxE0ghSYtD6hu
 SUMMARY:百度 发布财报
-DTSTAMP:20261213T192930Z
+DTSTAMP:20261214T212728Z
 DTSTART;VALUE=DATE:20261116
-DESCRIPTION:财务季度：Sep/2026。\n代码：BIDU，公司：百度，行业: 互联网。\n预计每股收益: $0.57，当前市值: $25
-	\,158\,281\,200。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=BIDU \n在富途查
-	看：https://www.futunn.com/hk/stock/BIDU-US 
+DESCRIPTION:财务季度：Sep/2026。\n代码：BIDU，公司：百度，
+	行业: 互联网。\n预计每股收益: $0.57，当前市值: $25\,158\,
+	281\,200。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=BIDU
+	 \n在富途查看：https://www.futunn.com/hk/stock/BIDU-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
@@ -22,13 +23,14 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:OHaRY5ADdrsWyLWl0ymrJ
+UID:wfkY50kFOnMluX-kdzUAZ
 SUMMARY:小鹏汽车 发布财报
-DTSTAMP:20261213T192930Z
+DTSTAMP:20261214T212728Z
 DTSTART;VALUE=DATE:20261116
-DESCRIPTION:财务季度：Sep/2026。\n代码：XPEV，公司：小鹏汽车，行业: 汽车。\n预计每股收益: ，当前市值: $9\,264
-	\,538\,600。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=XPEV \n在富途查看：htt
-	ps://www.futunn.com/hk/stock/XPEV-US 
+DESCRIPTION:财务季度：Sep/2026。\n代码：XPEV，公司：小鹏汽
+	车，行业: 汽车。\n预计每股收益: ，当前市值: $9\,264\,538
+	\,600。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=XPEV \n
+	在富途查看：https://www.futunn.com/hk/stock/XPEV-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
@@ -38,13 +40,14 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:CSiZUbs3Wd8N7cwWRtHgG
+UID:veZTKUGLS4oyjAgHGLAvC
 SUMMARY:京东 发布财报
-DTSTAMP:20261213T192930Z
+DTSTAMP:20261214T212728Z
 DTSTART;VALUE=DATE:20261117
-DESCRIPTION:财务季度：Sep/2026。\n代码：JD，公司：京东，行业: 电子商务。\n预计每股收益: $0.89，当前市值: $34\
-	,177\,921\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=JD \n在富途查看：h
-	ttps://www.futunn.com/hk/stock/JD-US 
+DESCRIPTION:财务季度：Sep/2026。\n代码：JD，公司：京东，行
+	业: 电子商务。\n预计每股收益: $0.89，当前市值: $34\,177\,
+	921\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=JD \
+	n在富途查看：https://www.futunn.com/hk/stock/JD-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
@@ -54,13 +57,14 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:4rknvRfL_suZx7j6kmLBK
+UID:qMmlTyYX2MYDTa64JrO1O
 SUMMARY:阿里巴巴 发布财报
-DTSTAMP:20261213T192930Z
+DTSTAMP:20261214T212728Z
 DTSTART;VALUE=DATE:20261119
-DESCRIPTION:财务季度：Sep/2026。\n代码：BABA，公司：阿里巴巴，行业: 电子商务。\n预计每股收益: $1.56，当前市值: 
-	$201\,817\,309\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=BABA \n
-	在富途查看：https://www.futunn.com/hk/stock/BABA-US 
+DESCRIPTION:财务季度：Sep/2026。\n代码：BABA，公司：阿里巴
+	巴，行业: 电子商务。\n预计每股收益: $1.56，当前市值: $
+	201\,817\,309\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?s
+	ymbol=BABA \n在富途查看：https://www.futunn.com/hk/stock/BABA-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
@@ -70,13 +74,14 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:uE0P0P3tx4RUE0H7bzOPd
+UID:3CPptFfWW7XabmcWBuOOb
 SUMMARY:拼多多 发布财报
-DTSTAMP:20261213T192930Z
+DTSTAMP:20261214T212728Z
 DTSTART;VALUE=DATE:20261119
-DESCRIPTION:财务季度：Sep/2026。\n代码：PDD，公司：拼多多，行业: 电子商务。\n预计每股收益: $2.61，当前市值: $1
-	22\,412\,098\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=PDD \n在富途
-	查看：https://www.futunn.com/hk/stock/PDD-US 
+DESCRIPTION:财务季度：Sep/2026。\n代码：PDD，公司：拼多多
+	，行业: 电子商务。\n预计每股收益: $2.61，当前市值: $122
+	\,412\,098\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symb
+	ol=PDD \n在富途查看：https://www.futunn.com/hk/stock/PDD-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
@@ -86,13 +91,14 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:GxgtQ_P9hwB28XTqy9pnu
+UID:jdIPZtrnDZYP2q5C8LBBU
 SUMMARY:理想汽车 发布财报
-DTSTAMP:20261213T192930Z
+DTSTAMP:20261214T212728Z
 DTSTART;VALUE=DATE:20261125
-DESCRIPTION:财务季度：Sep/2026。\n代码：LI，公司：理想汽车，行业: 汽车。\n预计每股收益: ($0.08)，当前市值: $1
-	0\,456\,837\,100。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=LI \n在富途查看
-	：https://www.futunn.com/hk/stock/LI-US 
+DESCRIPTION:财务季度：Sep/2026。\n代码：LI，公司：理想汽车
+	，行业: 汽车。\n预计每股收益: ($0.08)，当前市值: $10\,456
+	\,837\,100。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=LI
+	 \n在富途查看：https://www.futunn.com/hk/stock/LI-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
@@ -102,13 +108,14 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:Lb9eQtga7brJUeVInDkEi
+UID:JQRAmgnj3oiK-7wbaJr2A
 SUMMARY:BOSS 直聘 发布财报
-DTSTAMP:20261213T192930Z
+DTSTAMP:20261214T212728Z
 DTSTART;VALUE=DATE:20261125
-DESCRIPTION:财务季度：Sep/2026。\n代码：BZ，公司：BOSS 直聘，行业: 人力资源。\n预计每股收益: ($0.02)，当前市
-	值: $6\,010\,986\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=BZ \n在
-	富途查看：https://www.futunn.com/hk/stock/BZ-US 
+DESCRIPTION:财务季度：Sep/2026。\n代码：BZ，公司：BOSS 直聘
+	，行业: 人力资源。\n预计每股收益: ($0.02)，当前市值: $6
+	\,010\,986\,000。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symb
+	ol=BZ \n在富途查看：https://www.futunn.com/hk/stock/BZ-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
@@ -118,13 +125,14 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:JNX1pOSOGQQlYoBgE3995
+UID:vMm6Yw6JBUnng2ThlSXbD
 SUMMARY:蔚来 发布财报
-DTSTAMP:20261213T192930Z
+DTSTAMP:20261214T212728Z
 DTSTART;VALUE=DATE:20261201
-DESCRIPTION:财务季度：Sep/2026。\n代码：NIO，公司：蔚来，行业: 汽车。\n预计每股收益: ($0.03)，当前市值: $7\
-	,241\,377\,800。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=NIO \n在富途查看：
-	https://www.futunn.com/hk/stock/NIO-US 
+DESCRIPTION:财务季度：Sep/2026。\n代码：NIO，公司：蔚来，
+	行业: 汽车。\n预计每股收益: ($0.03)，当前市值: $7\,241\,37
+	7\,800。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=NIO \n
+	在富途查看：https://www.futunn.com/hk/stock/NIO-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
@@ -134,13 +142,14 @@ TRIGGER:-PT2H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:63iXDjn1rUsbAl2z_lb59
+UID:1f0gBPe-NKs3SLa86j6Xu
 SUMMARY:C3.ai 发布财报
-DTSTAMP:20261213T192930Z
+DTSTAMP:20261214T212728Z
 DTSTART;VALUE=DATE:20261202
-DESCRIPTION:财务季度：Oct/2026。\n代码：AI，公司：C3.ai，行业: 软件。\n预计每股收益: ($0.58)，当前市值: $
-	1\,763\,755\,010。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=AI \n在富途查看
-	：https://www.futunn.com/hk/stock/AI-US 
+DESCRIPTION:财务季度：Oct/2026。\n代码：AI，公司：C3.ai，行
+	业: 软件。\n预计每股收益: ($0.58)，当前市值: $1\,763\,755\,
+	010。\n ~~~~~~~~~~~~ \n在股票 app 打开： stocks://?symbol=AI \n在
+	富途查看：https://www.futunn.com/hk/stock/AI-US 
 STATUS:CONFIRMED
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 BEGIN:VALARM
